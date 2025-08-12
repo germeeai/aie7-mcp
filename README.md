@@ -78,6 +78,20 @@ The server will start and listen for commands via standard input/output.
 
 The server provides a `web_search` tool that can be used to search the web for information about a given query. This is achieved by calling the `web_search` function with the desired query string.
 
+### Shopify Storefront configuration
+
+Add these to your `.env` (or copy `.env.example`):
+
+```
+SHOPIFY_STORE_DOMAIN=your-shop.myshopify.com
+SHOPIFY_STOREFRONT_TOKEN=shpua_xxx
+SHOPIFY_API_VERSION=2024-07
+```
+
+Available tools:
+- `shopify_shop_and_products(first: int = 6)`
+- `shopify_graphql(query: str, variables_json: str = "{}")`
+
 ## Activities: 
 
 There are a few activities for this assignment!

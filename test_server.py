@@ -5,8 +5,8 @@ async def main():
     async with Client("server.py") as client:
         tools = await client.list_tools()
         print(f"Available tools: {tools}")
-        result = await client.call_tool("web_search", {"query": "What is the capital of France?"})
-        print(f"Result: {result}")
+        # result = await client.call_tool("web_search", {"query": "What is the capital of France?"})
+        # print(f"Result: {result}")
 
 if __name__ == "__main__":
     import asyncio
